@@ -191,11 +191,10 @@ def process_file(cfg: dict) -> None:
         source = clean_meta(row.get("Media_Source"))
         verb = clean_meta(row.get("Target_Verb_Lemma"))
         url = clean_meta(row.get("Article_URL"))
-        pattern = clean_meta(row.get("Pattern"))
 
         lines.append(
             f'<doc language="{lang}" year="{year}" source="{source}" '
-            f'verb="{verb}" url="{url}" pattern="{pattern}">'
+            f'verb="{verb}" url="{url}">'
         )
         lines.append(sentence)
         lines.append("</doc>")
